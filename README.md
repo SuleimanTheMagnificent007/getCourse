@@ -1,2 +1,3 @@
 # getCourse
 koko
+## prject notes
